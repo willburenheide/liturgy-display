@@ -53,7 +53,7 @@ class LiturgyBridge(private val activity: Activity, private val webView: WebView
                 connectTimeout = 10_000
                 readTimeout = 15_000
                 instanceFollowRedirects = true
-                setRequestProperty("User-Agent", "liturgy-tv (+https://github.com/willburenheide/liturgy-tv)")
+                setRequestProperty("User-Agent", "liturgy-display (+https://github.com/willburenheide/liturgy-display)")
             }
             if (conn.responseCode !in 200..299) return ""
             val out = StringBuilder()

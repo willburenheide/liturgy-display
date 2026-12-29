@@ -17,7 +17,7 @@
 //
 // Where the saint and the Gospel come from: Franciscan Media's and Word on Fire's feeds don't
 // allow web pages to read them (no CORS header), so the panel needs one of:
-//   api:    a liturgy-frame Worker (https://github.com/willburenheide/liturgy-frame), which reads
+//   api:    a liturgy-display Worker (https://github.com/willburenheide/liturgy-display), which reads
 //           them and answers /api/daily. Works in any browser.
 //   bridge: your Android app reads them for the page. See android/LiturgyBridge.kt.
 // With neither, the line, glow, wreath and Holy Day reminder still work; the panel says what's missing.
@@ -28,7 +28,7 @@
 //   glow      true (default) for the colour glow; or an element to use for it
 //   wreath    true (default) for the Advent wreath badge; or an element to put it in
 //   calendar  Liturgical Calendar API calendar, default "nation/US" ("" = General Roman Calendar)
-//   api       liturgy-frame Worker address;  key: its ACCESS_KEY if it has one
+//   api       liturgy-display Worker address;  key: its ACCESS_KEY if it has one
 //   bridge    the Android bridge object (default: window.LiturgyBridge if present)
 (function () {
   "use strict";
@@ -227,7 +227,7 @@
   }
   function wait(msg) { return '<p class="lit-wait">' + esc(msg) + "</p>"; }
   function readingSub(d) { return (today && today.t ? today.t + " · " : "") + d.toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" }); }
-  var NEEDS = "The saint and the Gospel need a liturgy-frame Worker (the api option) or the Android bridge. See the README.";
+  var NEEDS = "The saint and the Gospel need a liturgy-display Worker (the api option) or the Android bridge. See the README.";
 
   // Home screens often act on OK when the key comes up: swallow that too while a panel is open or
   // was just closed by it. Registered first, so it sees whether a panel was open on key down.
@@ -256,7 +256,7 @@
     if (saintDay) openSaint(); else openGospel();
   }
 
-  // ---- from a liturgy-frame Worker (/api/daily): already parsed
+  // ---- from a liturgy-display Worker (/api/daily): already parsed
   function fromWorker() {
     var day = ymd(new Date());
     if (dailyCache && dailyCache.date === day) return Promise.resolve(dailyCache);

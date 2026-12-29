@@ -43,11 +43,11 @@
     }
     tick(); setInterval(tick, 10e3);
 
-    // ?api=https://your-worker.workers.dev to read the saint and Gospel from a liturgy-frame Worker.
+    // ?api=https://your-worker.workers.dev to read the saint and Gospel from a liturgy-display Worker.
     var api = new URLSearchParams(location.search).get('api') || '';
     LiturgyTV.start({ line: document.getElementById('litcal'), api: api });
     document.getElementById('hint').textContent = api || window.LiturgyBridge ? '← → to move · Enter to open'
-      : 'Add ?api=<your liturgy-frame Worker> to this address for the saint and Gospel';
+      : 'Add ?api=<your liturgy-display Worker> to this address for the saint and Gospel';
 
     // Remote: Left and Right move between buttons, Enter opens.
     var buttons = [].slice.call(document.querySelectorAll('nav button'));

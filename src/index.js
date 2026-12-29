@@ -1,4 +1,4 @@
-// liturgy-frame: a small Cloudflare Worker that answers two questions for a home screen.
+// liturgy-display: a small Cloudflare Worker that answers two questions for a home screen.
 //
 //   GET /api/liturgy?date=YYYY-MM-DD
 //       The day on the Roman Calendar (your national calendar): every celebration, highest rank
@@ -27,7 +27,7 @@
 // The text itself is never stored in this repository: it is fetched from the publishers each
 // day and shown with their name. Please keep the credit lines.
 
-const UA = { 'user-agent': 'liturgy-frame (+https://github.com/willburenheide/liturgy-frame)' };
+const UA = { 'user-agent': 'liturgy-display (+https://github.com/willburenheide/liturgy-display)' };
 let memo = {};
 
 export default {
