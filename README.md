@@ -1,5 +1,7 @@
 # liturgy-tv
 
+![The demo home screen on Gaudete Sunday: Advent wreath, a rose glow, and today's celebration under the clock](docs/tv-advent.png)
+
 The Church's day on your TV's home screen, controlled with the remote. Under the clock it shows a
 line with today's feast and a dot in the liturgical colour. The screen takes on a soft glow in that
 colour. In Advent, an Advent wreath appears, and the evening before a Holy Day of Obligation you get
@@ -10,6 +12,8 @@ The whole thing is one file, `web/liturgy-tv.js`: plain JavaScript with no libra
 web-based home screens people build for Android TV, Google TV and Fire TV.
 
 Have a photo frame or wall tablet? See **[liturgy-frame](https://github.com/willburenheide/liturgy-frame)**.
+
+![The evening before the Immaculate Conception, with a Holy Day of Obligation reminder](docs/tv-holy-day.png)
 
 ## Try it
 
