@@ -1,5 +1,7 @@
 # liturgy-frame
 
+![The card on Gaudete Sunday: rose bar, today's Gospel, and an Advent wreath with three candles lit](docs/card-advent.png)
+
 Bring the Church's day into your home: a small card for a photo frame, wall tablet or kitchen
 dashboard that shows today's feast in its liturgical colour, the Saint of the Day, the day's
 Gospel with Bishop Barron's reflection, an Advent wreath that lights itself, and a reminder before
@@ -29,6 +31,8 @@ Have a TV instead? See **[liturgy-tv](https://github.com/willburenheide/liturgy-
 - **Holy Day of Obligation reminder** from 3 PM the day before until noon on the day. In the US
   it knows when the obligation is lifted, for example when Jan 1, Aug 15 or Nov 1 falls on a
   Saturday or Monday.
+
+![The evening before the Immaculate Conception: a banner says tomorrow is a Holy Day of Obligation](docs/holy-day-reminder.png)
 
 ## Set it up (about 10 minutes)
 

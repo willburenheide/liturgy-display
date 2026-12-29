@@ -140,7 +140,7 @@
         '<div class="lc-name">' + esc(c.name) + '</div>' +
         (opt.length ? '<div class="lc-opt">' + opt.map(function (o) { return esc(o.rank) + ': ' + esc(o.name); }).join(' · ') + '</div>' : '') +
         '<div class="lc-meta"><span class="lc-dot" style="background:' + sw + '"></span>' + esc(col.charAt(0).toUpperCase() + col.slice(1)) + (meta ? ' · ' + esc(meta) : '') + '</div>' +
-        (x ? '<div class="lc-meta">' + esc([x.rosary ? 'Rosary: ' + x.rosary + ' Mysteries' : '', x.sundayCycle ? 'Year ' + x.sundayCycle : '', x.weekdayCycle ? 'Weekday cycle ' + x.weekdayCycle : ''].filter(Boolean).join(' · ')) + '</div>' : '') +
+        (x ? '<div class="lc-meta">' + esc([x.rosary ? 'Rosary: ' + x.rosary + ' Mysteries' : '', x.sundayCycle ? 'Year ' + x.sundayCycle : '', /^I{1,2}$/.test(x.weekdayCycle) ? 'Weekday cycle ' + x.weekdayCycle : ''].filter(Boolean).join(' · ')) + '</div>' : '') +
         (go ? '<div class="lc-go">' + go + '</div>' : '') +
         '</div>' + (wreathOn ? wreathHTML(wreathCandles(c.season, new Date())) : '');
       holyTick();
